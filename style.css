@@ -1,0 +1,152 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 30px;
+}
+
+#home {
+    background: #f4f4f4;
+    text-align: center;
+}
+
+#home h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#home button {
+    padding: 10px 20px;
+    border: none;
+    background: #111;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ABOUT & SKILLS */
+#about,
+#skills {
+    max-width: 900px;
+    margin: auto;
+}
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+#skills li {
+    background: #eee;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+/* PROJECTS */
+#projects {
+    background: #f9f9f9;
+}
+
+.project {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.project a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #007BFF;
+}
+
+/* CONTACT */
+#contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact input,
+#contact textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+#contact button {
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+}
